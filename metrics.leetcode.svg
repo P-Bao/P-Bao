@@ -28,18 +28,18 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge easy">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="79.64555669050051 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">237</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/979</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="79.39059304703477 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">236</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/978</text>
                                 </svg>
                                 <span class="title">Easy</span>
                             </div>
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge medium">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="57.73537604456824 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">378</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/2154</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="57.86125290023202 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">379</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/2155</text>
                                 </svg>
                                 <span class="title">Medium</span>
                             </div>
