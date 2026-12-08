@@ -22,6 +22,13 @@ I build retrieval and fine-tuning pipelines for Vietnamese text, and the small w
 
 Smaller things: Kubernetes deployment scripts in [k8s-deployment](https://github.com/P-Bao/k8s-deployment), a [photo-sharing](https://github.com/P-Bao/photo-sharing) app, and C++ data-structure and algorithm practice in [Olympic---DSA](https://github.com/P-Bao/Olympic---DSA) and [TRR_II_PTIT](https://github.com/P-Bao/TRR_II_PTIT).
 
+## Research
+
+**Towards Automated Multiple-Choice Question Generation with Small Language Models via Direct Preference Optimization**
+Duc Ngo, Cong Tran, Hung Nguyen, **Bao Phan**, Cuong Pham. Poster presentation at [SOICT 2026](https://easychair.org/smart-program/SOICT2026/2026-12-04.html#talk:332759).
+
+Can a small model write good multiple-choice questions for university Computer Science courses? We fine-tune Qwen2.5-7B-Instruct with DPO and LoRA on a curated preference dataset, aiming for questions that make sense on their own, without pointing back to the source text. 88.57% of generated questions pass all quality checks, and 97.86% are context-independent, ahead of larger models.
+
 ## Elsewhere
 
 I train models and enter competitions on [Kaggle](https://www.kaggle.com/baopv051).
